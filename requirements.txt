@@ -1,0 +1,4 @@
+fastapi==0.162.5
+pydantic==2.14.4
+scikit-learn==1.7.2
+pytest==9.2.0
